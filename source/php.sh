@@ -1,3 +1,8 @@
+# i3T4AN (Ethan Blair) — project maintainer
+# Project: LIBRE-HACKTIVATOR_iOS_12-16
+# File: source/php.sh
+# First tracked: 2026-03-13
+
 echo "IOS PHP UNLOCK"
 echo "Checking for python3..."
 if ! [ -x "$(command -v python3)" ]; then

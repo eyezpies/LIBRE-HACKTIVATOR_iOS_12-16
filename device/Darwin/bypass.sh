@@ -1,4 +1,8 @@
 #!/bin/bash
+# i3T4AN (Ethan Blair) — project maintainer
+# Project: LIBRE-HACKTIVATOR_iOS_12-16
+# File: device/Darwin/bypass.sh
+# First tracked: 2026-03-13
 
 rm -rf ~/.ssh/known_hosts
 

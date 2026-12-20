@@ -1,3 +1,7 @@
+# i3T4AN (Ethan Blair) — project maintainer
+# Project: LIBRE-HACKTIVATOR_iOS_12-16
+# File: source/root_shell.sh
+# First tracked: 2026-03-13
 
 echo "IOS, root shell, ONLY WORKS ON PWNED DEVICES"
 echo "Checking for python3..."

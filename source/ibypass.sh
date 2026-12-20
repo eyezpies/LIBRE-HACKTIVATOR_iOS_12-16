@@ -1,4 +1,8 @@
 #!/bin/bash
+# i3T4AN (Ethan Blair) — project maintainer
+# Project: LIBRE-HACKTIVATOR_iOS_12-16
+# File: source/ibypass.sh
+# First tracked: 2026-03-13
 
 echo "Welcome to iCloud Unlock  0.1"
 echo "To make this exploit work, we will launch checkra1n jailbreak. Please follow the instructions and do not close the terminal."

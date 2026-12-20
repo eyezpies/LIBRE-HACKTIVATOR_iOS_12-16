@@ -1,3 +1,8 @@
+# i3T4AN (Ethan Blair) — project maintainer
+# Project: LIBRE-HACKTIVATOR_iOS_12-16
+# File: source/scripts/bypass.py
+# First tracked: 2026-03-13
+
 import socketserver
 import paramiko
 import usbmux
